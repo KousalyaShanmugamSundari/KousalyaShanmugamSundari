@@ -1,48 +1,44 @@
-# 🛒 Amazon Fresh – SQL Data Engineering & Analytics
+# 👋 Hi, I'm Kousalya Shanmugam Sundari  
+### Data Eng, Mgmt & Governance Analyst | Business Analyst | Data Analyst
 
-This project simulates an end-to-end **data engineering and analytics** pipeline for an online grocery platform (Amazon Fresh-style).
+Welcome to my GitHub portfolio!  
+I work across **Business Analysis, Data Analytics, Product Ownership, and Data Engineering**, building data-driven solutions using **SQL, Power BI, Excel, Python, PostgreSQL, and Tableau**.
 
-## 🎯 Objectives
-- Design a relational database schema  
-- Clean and validate raw data  
-- Normalize tables to 3NF  
-- Enforce PK/FK and CHECK constraints  
-- Generate business insights using SQL  
+---
 
-## 🗂️ Database Design
-Main tables:
-- `customers`
-- `orders`
-- `products`
-- `suppliers`
-- `order_details`
-- `reviews`
+## 🚀 About Me
+- 3+ years of experience in **Data Engineering, Management & Governance (Accenture – Airbus)**  
+- Strong in **SQL, Power BI, Excel, Python, Data Modelling, RFM, Predictive Analytics**  
+- Experience with **BRD/FRD, User Stories, Agile/Scrum, Product Ownership & Stakeholder Management**  
+- Passionate about turning raw data into insights and business decisions  
 
-Includes:
-- UUID-based primary keys  
-- Foreign key relationships  
-- Data type standardization  
+---
 
-## 🧹 Data Cleaning & Governance
-- Removed invalid/malformed IDs using regex  
-- Fixed missing UUIDs using generated keys  
-- Standardized dates and numeric fields  
-- Backed up problematic rows into separate tables  
-- Ensured no orphan records (orders without customers, etc.)
+## 📊 Featured Projects
 
-## 📊 Analysis & Insights
-Sample insights:
-- High-value customers (₹5000+ total spend)  
-- Top-selling product categories  
-- Supplier stock distribution  
-- Prime member % by city  
+### 🛒 Amazon Fresh – SQL Data Engineering & Analytics  
+End-to-end relational database, data cleaning (1,000+ rows), normalization to 3NF, constraints, and insights like top customers, categories, and prime-member analysis.  
+🔗 [View project](#)
+
+### 🍽️ Zomato – SQL + Power BI Business Analytics  
+KPIs (₹15.57M revenue, AOV ₹1.04K, +9% MoM), delivery time trends, city-wise orders, and restaurant performance dashboards.  
+🔗 [View project](#)
+
+### 📈 Sales Insights – Excel Analytics  
+Analyzed 4,000+ sales rows, created Excel dashboards, highlighted ₹10.1M sales, ₹4M profit, and weak discount–sales correlation (R² = 0.0003).  
+🔗 [View project](#)
+
+### 💄 Nykaa – Digital Marketing & Business Analysis  
+Competitor and performance analysis with insights on engagement, retention, and pricing strategy.  
+🔗 [View project](#)
+
+---
 
 ## 🛠️ Tech Stack
-- PostgreSQL  
-- SQL (DDL, DML, Constraints, Window Functions)  
-- dbdiagram.io  
+**SQL | Power BI | Excel | Python | Tableau | PostgreSQL | Jira | ServiceNow | dbdiagram.io | Agile/Scrum**
 
-## 📁 Files
-- `scripts/` – SQL scripts for schema, cleaning, and analysis  
-- `erd/` – ERD diagram image (database structure)  
-- `notes/` – Documentation and summary of insights  
+---
+
+## 📫 Connect With Me
+- **LinkedIn:** [Your LinkedIn URL]  
+- **Email:** kousalyashanmugamsundari@gmail.com
